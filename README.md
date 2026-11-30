@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Mohiuddin%20Bilwal&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Researcher%20%C2%B7%20Backend%20Engineer&descSize=20&descAlignY=60&animation=fadeIn" alt="Mohiuddin Bilwal" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Mohiuddin%20Bilwal&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Researcher%20%C2%B7%20Full-Stack%20Engineer&descSize=20&descAlignY=60&animation=fadeIn" alt="Mohiuddin Bilwal" width="100%"/>
 
 <a href="https://github.com/ayon037">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=7C3AED&center=true&vCenter=true&width=720&height=44&lines=LLM+agents+that+compress+neural+networks;Scaled+a+SaaS+platform+from+200+to+2%2C000%2B+users;Researcher+at+SwAPP+Lab%2C+Iowa+State;Building+AI+agents+on+AWS+Bedrock+AgentCore;1%2C500%2B+problems+solved+%C2%B7+URC+2021+world+%231+of+36" alt="Typing intro"/>
