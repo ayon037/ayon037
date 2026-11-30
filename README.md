@@ -109,7 +109,7 @@ Built for the AWS Future Agent Engineer nanodegree.
 
 <br/>
 
-- AWS AI & ML Scholars Scholarship (Out of 1M Candidates Globally): Future AWS Agent Engineer Nanodegree (AWS-sponsored)
+- AWS AI & ML Scholars Scholarship (Over 1M Candidates Globally): Future AWS Agent Engineer Nanodegree (AWS-sponsored)
 - Aspire Leaders Program 2025 and AI-Integrated Leadership Program 2026 (Aspire Institute)
 - Microsoft Certified: Azure AI Fundamentals
 - Kaggle ML Olympiad (CO2 emissions prediction): **24th of 70 teams**
