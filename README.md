@@ -25,7 +25,7 @@ I build software that stays fast under load, and I research how **LLM agents can
 | At a glance | |
 |---|---|
 | 💼 **Now** | Junior Software Engineer (R&D) at **TechnoNext Software Limited**, Dhaka (Jul 2025 – present) |
-| 🔬 **Research** | Researcher at **SwAPP Lab, Iowa State University** with Prof. Ali Jannesari (Aug 2025 – Jul 2026) |
+| 🔬 **Research** | Researcher at **SwAPP Lab** with Prof. Ali Jannesari (Aug 2025 – Jul 2026) |
 | 🎓 **Education** | B.Sc. in CSE, Military Institute of Science and Technology (MIST), CGPA 3.41/4.00 |
 | ☁️ **Learning** | AWS AI & ML Scholars: **Future AWS Agent Engineer** (Bedrock AgentCore, Strands, MCP, RAG, agent memory) |
 | 🏆 **Contests** | 1,500+ problems solved · **1st of 36** universities at University Rover Challenge 2021 (Software & Communication team) |
