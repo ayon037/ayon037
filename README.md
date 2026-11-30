@@ -41,7 +41,7 @@ I build software that stays fast under load, and I research how **LLM agents can
 | **APQF**: Agentic Profiling-Guided Structured Pruning and Mixed-Precision Quantization with Adaptive Fine-Tuning | SC26 | ✅ Accepted |
 | **ProfilingAgent**: Profiling-Guided Agentic Reasoning for Adaptive Model Optimization | IEEE Computational Intelligence Society | 🔄 Under review |
 | A Multi-Modal Assistive Robot Navigation System for Physically Impaired Users | IEEE QPAIN 2025 | ✅ Accepted |
-| Proposing and Evaluating a Modified Keyboard Layout for One-Handed Users | ICCIT 2024 | 📄 Conference paper |
+| Proposing and Evaluating a Modified Keyboard Layout for One-Handed Users | ICCIT 2024 | ✅ Accepted |
 
 <table>
   <tr>
